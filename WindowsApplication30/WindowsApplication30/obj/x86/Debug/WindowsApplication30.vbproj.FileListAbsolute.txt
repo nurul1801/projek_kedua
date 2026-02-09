@@ -1,0 +1,12 @@
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\bin\Debug\WindowsApplication30.exe.config
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\bin\Debug\WindowsApplication30.exe
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\bin\Debug\WindowsApplication30.pdb
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\bin\Debug\WindowsApplication30.xml
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\obj\x86\Debug\WindowsApplication30.Form1.resources
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\obj\x86\Debug\WindowsApplication30.Form2.resources
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\obj\x86\Debug\WindowsApplication30.Form3.resources
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\obj\x86\Debug\WindowsApplication30.Resources.resources
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\obj\x86\Debug\WindowsApplication30.vbproj.GenerateResource.Cache
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\obj\x86\Debug\WindowsApplication30.exe
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\obj\x86\Debug\WindowsApplication30.xml
+c:\users\62853\documents\visual studio 2010\Projects\WindowsApplication30\WindowsApplication30\obj\x86\Debug\WindowsApplication30.pdb
